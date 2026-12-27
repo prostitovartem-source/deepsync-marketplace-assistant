@@ -1,0 +1,5 @@
+# Пороговые сравнения выполняются до округления.
+sales_drop_pct = 20
+min_prior_units = 10
+ad_ratio_pct = 15
+stock_days = 7
